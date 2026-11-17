@@ -13,12 +13,12 @@ Bug-Free Eureka is a free, open-source (Apache-2.0) API security toolkit for **N
 | If you want to… | Read |
 |---|---|
 | Understand what it does and doesn't do | [[FAQ]] |
-| Try it from source | [[Getting Started]] |
+| Try it from source | [[Getting Started|Getting-Started]] |
 | Run an audit in your terminal or CI | [[CLI]] |
 | See which checks exist | [[Rules]] |
 | Understand how it's built | [[Architecture]] |
-| Add middleware to an Express app | [[Express Adapter]] |
-| Know what's done and what's next | [[Roadmap and Status]] |
+| Add middleware to an Express app | [[Express Adapter|Express-Adapter]] |
+| Know what's done and what's next | [[Roadmap and Status|Roadmap-and-Status]] |
 | Contribute code, tests or a new rule | [[Contributing]] |
 | Report a vulnerability | [[Security]] |
 
