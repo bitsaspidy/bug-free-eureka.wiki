@@ -1,0 +1,18 @@
+# Security
+
+## Reporting a vulnerability
+
+**Please don't open a public issue.** Report it privately through GitHub: **[Report a vulnerability](https://github.com/bitsaspidy/bug-free-eureka/security/advisories/new)**. Details are in [`SECURITY.md`](https://github.com/bitsaspidy/bug-free-eureka/blob/main/SECURITY.md).
+
+Fixes are developed in a private advisory and released with a disclosure note when ready.
+
+## How the project protects itself
+
+* **No secrets in output** — canary-secret tests check findings, reports, errors, logs and snapshots.
+* **Never executes scanned code** — the auditor reads JSON evidence only, with size and path-containment limits.
+* **Supply chain** — GitHub Actions pinned to full commit SHAs, least-privilege permissions, CodeQL, dependency review and Dependabot; npm publishing will use trusted publishing (OIDC) with provenance.
+* **Reviews** — security-sensitive changes get an independent security review of the exact commit that is merged.
+
+## What Bug-Free Eureka is not
+
+It finds common, well-defined misconfigurations. It is not a penetration test, it can't prove vulnerabilities are absent, and it doesn't make an application "secure" or "OWASP compliant" on its own.
