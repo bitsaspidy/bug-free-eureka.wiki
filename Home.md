@@ -13,7 +13,7 @@ Bug-Free Eureka is a free, open-source (Apache-2.0) API security toolkit for **N
 | If you want to… | Read |
 |---|---|
 | Understand what it does and doesn't do | [[FAQ]] |
-| Try it from source | [[Getting Started|Getting-Started]] |
+| Try it from source | [[Getting Started]] |
 | Run an audit in your terminal or CI | [[CLI]] |
 | See which checks exist | [[Rules]] |
 | Understand how it's built | [[Architecture]] |
