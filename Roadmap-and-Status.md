@@ -1,0 +1,41 @@
+# Roadmap and Status
+
+*Last updated: 17 November 2026. The live status is the **Work-order status** table in the [README](https://github.com/bitsaspidy/bug-free-eureka#work-order-status) and the [work-order board](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/WORK_ORDERS.md).*
+
+## Releases
+
+Planning dates — security beats schedule.
+
+| Version | Scope |
+|---|---|
+| v0.1 | Core engine and the first four rules (BFE-001, 003, 005, 006) |
+| v0.2 | Express adapter |
+| v0.3 | CLI and CI integration with JSON and SARIF reports |
+| v0.4 | More rules, public beta (planned January 2027) |
+| v1.0 | Stable release after review (planned February 2027) |
+
+Nothing is published to npm until the release checks pass and the maintainer approves.
+
+## Work orders
+
+| WO | Work | Status |
+|---|---|---|
+| WO-000 | AI development team | ✅ Done |
+| WO-001 | Repository foundation | ✅ Done |
+| WO-002 | Security rule engine and report builder | ✅ Done |
+| WO-003 | BFE-001 security headers | ✅ Done |
+| WO-004 | BFE-003 request limits, BFE-006 trusted proxy | ✅ Done |
+| WO-005 | BFE-005 sensitive logging and redaction | ✅ Done |
+| WO-006 | CLI: `init`, `audit`, JSON and SARIF, exit codes | ✅ Done |
+| WO-007 | Express adapter | 🔄 In progress |
+| WO-008 | Cross-platform CI, CodeQL, dependency review, Dependabot | ✅ Done |
+| WO-009 | Documentation site | ⏳ To do |
+| WO-010 | npm publishing (Changesets, provenance) | ⏳ To do |
+| WO-011 | Sponsors and governance | ⏳ To do |
+| WO-012 | External beta | ⏳ To do |
+| WO-013 | Stable v1.0.0 | ⏳ To do |
+| WO-014 | Post-launch improvement | ⏳ To do |
+
+## Release checklist (every version)
+
+CI matrix green · every rule has pass/fail/not_assessed fixtures · adversarial tests reviewed · no unaccepted blocking vulnerabilities · no secrets in reports or logs · clean external install · package contents verified · docs claims accurate · maintainer approval.
