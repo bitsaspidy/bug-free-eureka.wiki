@@ -16,7 +16,7 @@ The rule didn't have enough facts (for example, how your reverse proxy is config
 Node.js 22, 24 and 26 on Linux, Windows and macOS — all nine combinations run in CI on every change.
 
 **Which frameworks?**
-Express first — the adapter (targeting Express 4 and 5) is in progress. The core is framework-free, so other adapters can follow after v1.0.
+Express first: the adapter supports Express 4 and 5 (rate limiter and redacting audit logger; see [[Express Adapter]]). The core is framework-free, so other adapters can follow after v1.0.
 
 **Will it make my API secure?**
 No tool can promise that. It catches common, well-defined misconfigurations early. Keep doing code review, dependency updates and, for important systems, penetration testing.

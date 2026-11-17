@@ -6,7 +6,7 @@
 |---|---|---|
 | `@bug-free-eureka/core` | Rule engine, rule registry, finding model, report builder, redaction (`redact`, `maskSecrets`, `maskLocation`) | nothing framework-specific |
 | `@bug-free-eureka/cli` | `init` and `audit` commands; text, JSON and SARIF output | core's public API only |
-| `@bug-free-eureka/express` | Opt-in middleware: rate limiter, redacting audit logger, hardening | core + Express (peer dependency) |
+| `@bug-free-eureka/express` | Opt-in middleware: rate limiter (memory or Redis store), redacting audit logger; hardening planned | core + Express (peer dependency) |
 
 Each package is independently installable and ships both **ESM and CommonJS** builds through tested `exports` maps.
 

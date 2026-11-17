@@ -39,7 +39,7 @@ Next: [[CLI]] for formats, CI usage and exit codes.
 ```
 packages/core      @bug-free-eureka/core     rule engine, rules, reports, redaction (no Express)
 packages/cli       @bug-free-eureka/cli      init / audit commands, JSON + SARIF output
-packages/express   @bug-free-eureka/express  opt-in Express middleware (in progress)
+packages/express   @bug-free-eureka/express  opt-in Express middleware: rate limiter, audit logger
 docs/rules         one page per rule (BFE-XXX.md)
 docs/WORK_ORDERS.md  work-order board
 ```
