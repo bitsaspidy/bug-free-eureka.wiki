@@ -36,7 +36,7 @@ Next: [[CLI]] for formats, CI usage and exit codes. The docs site has a step-by-
 
 ## Install (after the first release)
 
-**Not available yet.** Once the maintainer publishes the first release, install the packages you need. The first releases are planned as betas, so use the `beta` tag until a stable version exists:
+**Not available yet.** Once the maintainer publishes the first release, install the packages you need. The first release will be `0.1.0-beta.0`, so use the `beta` tag until a stable version exists (see [[Beta Testing|Beta-Testing]]):
 
 ```bash
 npm install @bug-free-eureka/express@beta        # Express middleware (pulls in core)

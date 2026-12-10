@@ -18,7 +18,7 @@ How Bug-Free Eureka versions and publishes `@bug-free-eureka/core`, `@bug-free-e
 
 ## Betas
 
-The first releases are planned as betas: `0.1.0-beta.0`, `0.1.0-beta.1`, and so on, under the npm tag `beta`. Install them with `npm install @bug-free-eureka/core@beta`. A plain `npm install` keeps the latest stable version.
+`main` is in Changesets beta mode (since WO-012), so the next version pull request produces `0.1.0-beta.0`, then `0.1.0-beta.1`, and so on, under the npm tag `beta`. **None is published yet:** the first publish waits for the maintainer's setup checklist. Install betas with `npm install @bug-free-eureka/core@beta`. Until a stable version exists, the first beta is also npm's `latest`, so a plain `npm install` gets a beta too. How to test and give feedback: [[Beta Testing|Beta-Testing]].
 
 ## What every release is checked for
 

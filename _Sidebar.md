@@ -5,6 +5,7 @@
 * [[CLI]]
 * [[Rules]]
 * [[Express Adapter|Express-Adapter]]
+* [[Beta Testing|Beta-Testing]]
 * [[FAQ]]
 
 **Project**
