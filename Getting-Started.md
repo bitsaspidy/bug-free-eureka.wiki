@@ -1,6 +1,6 @@
 # Getting Started
 
-> Bug-Free Eureka is **not yet on npm**. For now you build it from source. Install commands for after the first release are [below](#install-after-the-first-release).
+> Bug-Free Eureka is on npm as a **beta** (`0.1.0-beta.0`). Install it as [below](#install-from-npm), or build from source.
 
 ## Requirements
 
@@ -34,9 +34,9 @@ node <path-to-bug-free-eureka>/packages/cli/dist/bin.js audit
 
 Next: [[CLI]] for formats, CI usage and exit codes. The docs site has a step-by-step [Quickstart](https://bitsaspidy.github.io/bug-free-eureka/quickstart) with tested examples.
 
-## Install (after the first release)
+## Install from npm
 
-**Not available yet.** Once the maintainer publishes the first release, install the packages you need. The first release will be `0.1.0-beta.0`, so use the `beta` tag until a stable version exists (see [[Beta Testing|Beta-Testing]]):
+There is no stable version yet, so `latest` and `beta` both point at the beta. Pin `@beta` or an exact version (see [[Beta Testing|Beta-Testing]]):
 
 ```bash
 npm install @bug-free-eureka/express@beta        # Express middleware (pulls in core)
@@ -44,7 +44,7 @@ npm install --save-dev @bug-free-eureka/cli@beta # audit command for CI
 npx bug-free-eureka --version
 ```
 
-Every published version will carry npm provenance. See [[Releases]].
+Every version is published by the release workflow with npm provenance; check with `npm audit signatures`. See [[Releases]].
 
 ## Repository layout
 

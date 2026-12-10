@@ -1,6 +1,6 @@
 # CLI
 
-`@bug-free-eureka/cli` — **not yet on npm**; build it from source (see [[Getting Started|Getting-Started]]). Full reference: [CLI docs](https://bitsaspidy.github.io/bug-free-eureka/cli) and [configuration reference](https://bitsaspidy.github.io/bug-free-eureka/configuration).
+`@bug-free-eureka/cli` — beta on npm: `npm install --save-dev @bug-free-eureka/cli@beta`, then `npx bug-free-eureka` (or build from source, see [[Getting Started|Getting-Started]]). Full reference: [CLI docs](https://bitsaspidy.github.io/bug-free-eureka/cli) and [configuration reference](https://bitsaspidy.github.io/bug-free-eureka/configuration).
 
 ## Commands
 

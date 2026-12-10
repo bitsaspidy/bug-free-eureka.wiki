@@ -1,6 +1,6 @@
 How to try a Bug-Free Eureka beta and send feedback. The full guide is [on the docs site](https://bitsaspidy.github.io/bug-free-eureka/beta) ([`docs/beta.md`](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/beta.md)).
 
-> **Status:** no beta is on npm yet. `main` is ready to release `0.1.0-beta.0`, and the first publish waits for the maintainer's npm setup. Until then, build from source: see [[Getting Started|Getting-Started]].
+> **Status:** `0.1.0-beta.0` of core, express and cli is on npm, published by the release workflow with provenance (check with `npm audit signatures`).
 
 ## Before you start
 
@@ -8,7 +8,7 @@ How to try a Bug-Free Eureka beta and send feedback. The full guide is [on the d
 * A beta is not a security guarantee. Read the [limitations](https://bitsaspidy.github.io/bug-free-eureka/limitations).
 * Use a test app, not production, and no real secrets.
 
-## Install (once published)
+## Install
 
 ```bash
 npm install @bug-free-eureka/express@beta

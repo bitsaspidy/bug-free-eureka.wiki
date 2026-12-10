@@ -1,6 +1,6 @@
 # Releases
 
-How Bug-Free Eureka versions and publishes `@bug-free-eureka/core`, `@bug-free-eureka/express` and `@bug-free-eureka/cli`. **Nothing is published yet.** The full policy, including the maintainer's setup checklist, is [`docs/release-policy.md`](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/release-policy.md) ([on the docs site](https://bitsaspidy.github.io/bug-free-eureka/release-policy)).
+How Bug-Free Eureka versions and publishes `@bug-free-eureka/core`, `@bug-free-eureka/express` and `@bug-free-eureka/cli`. The first release, `0.1.0-beta.0`, was published on 10 December 2026. The full policy, including a record of the first-publish setup, is [`docs/release-policy.md`](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/release-policy.md) ([on the docs site](https://bitsaspidy.github.io/bug-free-eureka/release-policy)).
 
 ## Rules
 
@@ -18,7 +18,7 @@ How Bug-Free Eureka versions and publishes `@bug-free-eureka/core`, `@bug-free-e
 
 ## Betas
 
-`main` is in Changesets beta mode (since WO-012), so the next version pull request produces `0.1.0-beta.0`, then `0.1.0-beta.1`, and so on, under the npm tag `beta`. **None is published yet:** the first publish waits for the maintainer's setup checklist. Install betas with `npm install @bug-free-eureka/core@beta`. Until a stable version exists, the first beta is also npm's `latest`, so a plain `npm install` gets a beta too. How to test and give feedback: [[Beta Testing|Beta-Testing]].
+`main` is in Changesets beta mode (since WO-012), so version pull requests produce `0.1.0-beta.0` (published), then `0.1.0-beta.1`, and so on, under the npm tag `beta`. Install betas with `npm install @bug-free-eureka/core@beta`. Until a stable version exists, `latest` also points at the newest beta. Changesets does not move `latest` for betas, so the maintainer sets it after each beta publish. How to test and give feedback: [[Beta Testing|Beta-Testing]].
 
 ## What every release is checked for
 

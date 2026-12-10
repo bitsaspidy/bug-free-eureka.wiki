@@ -1,7 +1,7 @@
 # FAQ
 
 **Is it on npm?**
-Not yet. Build from source for now — see [[Getting Started|Getting-Started]]. The release pipeline is ready; the first release, `0.1.0-beta.0`, is prepared and will be published once the maintainer finishes the npm setup and approves it. See [[Releases]] and [[Beta Testing|Beta-Testing]].
+Yes, as a beta: `0.1.0-beta.0` of `@bug-free-eureka/core`, `express` and `cli`, with npm provenance. There is no stable version yet, and APIs may change before 1.0. See [[Beta Testing|Beta-Testing]] and [[Releases]].
 
 **Does it need a server, database, Docker or an account?**
 No. It runs inside your app and your CI. Redis is optional, only for a shared rate-limit store across multiple instances.
