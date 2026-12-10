@@ -1,6 +1,6 @@
 # Roadmap and Status
 
-*Last updated: 10 December 2026 (after WO-012 and the `0.1.0-beta.0` publish). The live status is the **Work-order status** table in the [README](https://github.com/bitsaspidy/bug-free-eureka#work-order-status) and the [work-order board](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/WORK_ORDERS.md).*
+*Last updated: 10 December 2026 (after the `0.1.0-beta.1` publish). The live status is the **Work-order status** table in the [README](https://github.com/bitsaspidy/bug-free-eureka#work-order-status) and the [work-order board](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/WORK_ORDERS.md).*
 
 ## Releases
 
@@ -14,7 +14,7 @@ Planning dates — security beats schedule.
 | v0.4 | More rules, public beta (planned January 2027) |
 | v1.0 | Stable release after review (planned February 2027) |
 
-`0.1.0-beta.0` is published on npm (tags `beta` and `latest`) with provenance. Stable 1.0 follows beta feedback and an API review. See [[Beta Testing|Beta-Testing]]. How releases work: [[Releases]].
+`0.1.0-beta.1` is the latest beta on npm (tags `beta` and `latest`) with provenance; `0.1.0-beta.0` was the first. Stable 1.0 follows beta feedback and an API review. See [[Beta Testing|Beta-Testing]]. How releases work: [[Releases]].
 
 ## Work orders
 
@@ -32,7 +32,7 @@ Planning dates — security beats schedule.
 | WO-009 | Documentation site ([bitsaspidy.github.io/bug-free-eureka](https://bitsaspidy.github.io/bug-free-eureka/)) | ✅ Done |
 | WO-010 | npm publishing pipeline (Changesets, package validation, OIDC, provenance); nothing published yet | ✅ Done |
 | WO-011 | Sponsors and governance | ✅ Done |
-| WO-012 | External beta: `0.1.0-beta.0` published, testing guide, feedback form | ✅ Done |
+| WO-012 | External beta: `0.1.0-beta.0` and `beta.1` published, testing guide, feedback form | ✅ Done |
 | WO-013 | Stable v1.0.0 | ⏳ To do |
 | WO-014 | Post-launch improvement | ⏳ To do |
 
