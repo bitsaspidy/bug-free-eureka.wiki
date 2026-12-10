@@ -9,6 +9,7 @@ Contributions are welcome — code, tests, rule proposals, docs, and testing on 
 3. Run before you push: `npm run build && npm run typecheck && npm run lint && npm run format:check && npm test`.
 4. Open a **draft** pull request and fill in the template — including what you did *not* verify.
 5. Add a changeset (`npm run changeset`) if you change a publishable package.
+   Changing the docs? Preview the site with `npm run docs:dev` and check it builds with `npm run docs:build`. The site pages live in `docs/`.
 6. Update `README.md` if your change affects what the README says.
 
 ## What reviewers look for

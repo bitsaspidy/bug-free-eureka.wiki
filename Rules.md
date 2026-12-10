@@ -1,6 +1,7 @@
 # Rules
 
 Every finding is **`pass`**, **`fail`** or **`not_assessed`**, with evidence and a suggested fix. Severities are defaults, not a judgment of your actual risk.
+Browse all rules with their evidence formats on the [docs site](https://bitsaspidy.github.io/bug-free-eureka/rules/).
 
 | ID | Checks for | Default severity | Status |
 |---|---|---|---|

@@ -13,4 +13,4 @@
 * [[Contributing]]
 * [[Security]]
 
-[Repository](https://github.com/bitsaspidy/bug-free-eureka)
+[Documentation site](https://bitsaspidy.github.io/bug-free-eureka/) · [Repository](https://github.com/bitsaspidy/bug-free-eureka)

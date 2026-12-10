@@ -1,6 +1,6 @@
 # CLI
 
-`@bug-free-eureka/cli` — **not yet on npm**; build it from source (see [[Getting Started|Getting-Started]]). Full reference: [`packages/cli/README.md`](https://github.com/bitsaspidy/bug-free-eureka/blob/main/packages/cli/README.md).
+`@bug-free-eureka/cli` — **not yet on npm**; build it from source (see [[Getting Started|Getting-Started]]). Full reference: [CLI docs](https://bitsaspidy.github.io/bug-free-eureka/cli) and [configuration reference](https://bitsaspidy.github.io/bug-free-eureka/configuration).
 
 ## Commands
 

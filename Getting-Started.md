@@ -32,7 +32,7 @@ node <path-to-bug-free-eureka>/packages/cli/dist/bin.js audit
 2. For each rule, point the config at a JSON **evidence file** that describes your app. Each rule's evidence format is in its rule page — see [[Rules]].
 3. `audit` prints a text report. Rules without evidence show as **not assessed**, which is never a pass.
 
-Next: [[CLI]] for formats, CI usage and exit codes.
+Next: [[CLI]] for formats, CI usage and exit codes. The docs site has a step-by-step [Quickstart](https://bitsaspidy.github.io/bug-free-eureka/quickstart) with tested examples.
 
 ## Repository layout
 

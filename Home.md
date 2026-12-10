@@ -32,6 +32,7 @@ Bug-Free Eureka is a free, open-source (Apache-2.0) API security toolkit for **N
 
 ## Links
 
+* **Documentation site:** [bitsaspidy.github.io/bug-free-eureka](https://bitsaspidy.github.io/bug-free-eureka/) (quickstart, CLI, Express, configuration, deployment, rules)
 * Repository: [github.com/bitsaspidy/bug-free-eureka](https://github.com/bitsaspidy/bug-free-eureka)
 * Announcement: [Introducing Bug-Free Eureka](https://satsaiinfo.com/blog/introducing-bug-free-eureka-an-open-source-api-security-toolkit-for-nodejs-and-express)
 * Maintainer: Devavrat Singh ([@bitsaspidy](https://github.com/bitsaspidy))

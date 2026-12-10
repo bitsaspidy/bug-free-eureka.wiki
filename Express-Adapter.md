@@ -1,6 +1,6 @@
 # Express Adapter
 
-`@bug-free-eureka/express`: opt-in middleware for **Express 4 and 5** (a peer dependency, `^4.21.0 || ^5.0.0`). **Not yet on npm.** Full reference: [`packages/express/README.md`](https://github.com/bitsaspidy/bug-free-eureka/blob/main/packages/express/README.md).
+`@bug-free-eureka/express`: opt-in middleware for **Express 4 and 5** (a peer dependency, `^4.21.0 || ^5.0.0`). **Not yet on npm.** Full reference: [Express adapter docs](https://bitsaspidy.github.io/bug-free-eureka/express) · [deployment guide](https://bitsaspidy.github.io/bug-free-eureka/deployment) (reverse proxies, HTTPS, Redis, Docker, PM2, Nginx).
 
 Nothing is enabled by default. Neither middleware changes `trust proxy`, body parsers, headers or your other middleware.
 
