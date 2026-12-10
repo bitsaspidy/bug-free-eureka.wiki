@@ -25,4 +25,4 @@ No tool can promise that. It catches common, well-defined misconfigurations earl
 Yes — `audit --format sarif`. See [[CLI]].
 
 **How can I help?**
-Try it on your own project and open issues, propose rules, or send PRs. See [[Contributing]].
+Try it on your own project and open issues, propose rules, or send PRs. See [[Contributing]]. You can also sponsor the project through [GitHub Sponsors](https://github.com/sponsors/bitsaspidy); see [SPONSORS.md](https://github.com/bitsaspidy/bug-free-eureka/blob/main/SPONSORS.md).

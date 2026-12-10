@@ -20,3 +20,5 @@ Contributions are welcome — code, tests, rule proposals, docs, and testing on 
 * Every new runtime dependency justified in the PR.
 
 The maintainer merges all PRs. Security-sensitive changes (redaction, parsing, file access, network, auth, output formats, dependencies) get an extra security review.
+
+Not a coder? Testing the beta ([[Beta Testing|Beta-Testing]]) and reporting issues helps too, and so does [sponsoring the project](https://github.com/sponsors/bitsaspidy).

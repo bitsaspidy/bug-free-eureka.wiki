@@ -30,7 +30,7 @@ Planning dates — security beats schedule.
 | WO-007 | Express adapter: rate limiter, redacting audit logger, Redis store | ✅ Done |
 | WO-008 | Cross-platform CI, CodeQL, dependency review, Dependabot | ✅ Done |
 | WO-009 | Documentation site ([bitsaspidy.github.io/bug-free-eureka](https://bitsaspidy.github.io/bug-free-eureka/)) | ✅ Done |
-| WO-010 | npm publishing pipeline (Changesets, package validation, OIDC, provenance); nothing published yet | ✅ Done |
+| WO-010 | npm publishing pipeline (Changesets, package validation, OIDC, provenance) | ✅ Done |
 | WO-011 | Sponsors and governance | ✅ Done |
 | WO-012 | External beta: `0.1.0-beta.0` and `beta.1` published, testing guide, feedback form | ✅ Done |
 | WO-013 | Stable v1.0.0 | ⏳ To do |
