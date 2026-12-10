@@ -11,6 +11,7 @@ Fixes are developed in a private advisory and released with a disclosure note wh
 * **No secrets in output** — canary-secret tests check findings, reports, errors, logs and snapshots.
 * **Never executes scanned code** — the auditor reads JSON evidence only, with size and path-containment limits.
 * **Supply chain** — GitHub Actions pinned to full commit SHAs, least-privilege permissions, CodeQL, dependency review and Dependabot; npm publishing runs only from `main`, through npm trusted publishing (OIDC) with provenance, after the maintainer approves it, with no npm token stored anywhere. See [[Releases]].
+* **Dependency alerts** — open Dependabot alerts are triaged and fixed in a normal PR. As of 2026-12-10 there are none open: dev-only tooling updates landed in [PR #41](https://github.com/bitsaspidy/bug-free-eureka/pull/41), and no published package was affected.
 * **Reviews** — security-sensitive changes get an independent security review of the exact commit that is merged.
 
 ## What Bug-Free Eureka is not
