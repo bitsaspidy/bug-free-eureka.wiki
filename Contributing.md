@@ -6,9 +6,9 @@ Contributions are welcome — code, tests, rule proposals, docs, and testing on 
 
 1. Find or open an issue (bug report, feature request or **rule proposal** templates).
 2. Branch from `main`: `feat/…`, `fix/…`, `test/…`, `docs/…` or `ci/…`.
-3. Run before you push: `npm run build && npm run typecheck && npm run lint && npm run format:check && npm test`.
+3. Run before you push: `npm run build && npm run typecheck && npm run lint && npm run format:check && npm test`. If you change a package's files, exports or build, also run `npm run verify:packages`.
 4. Open a **draft** pull request and fill in the template — including what you did *not* verify.
-5. Add a changeset (`npm run changeset`) if you change a publishable package.
+5. Add a changeset (`npm run changeset`) if you change a publishable package. Never edit versions or `CHANGELOG.md` by hand: the release workflow's version PR does that (see [[Releases]]).
    Changing the docs? Preview the site with `npm run docs:dev` and check it builds with `npm run docs:build`. The site pages live in `docs/`.
 6. Update `README.md` if your change affects what the README says.
 

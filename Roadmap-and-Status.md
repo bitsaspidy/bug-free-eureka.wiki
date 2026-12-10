@@ -1,6 +1,6 @@
 # Roadmap and Status
 
-*Last updated: 10 December 2026 (after WO-009). The live status is the **Work-order status** table in the [README](https://github.com/bitsaspidy/bug-free-eureka#work-order-status) and the [work-order board](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/WORK_ORDERS.md).*
+*Last updated: 10 December 2026 (after WO-010). The live status is the **Work-order status** table in the [README](https://github.com/bitsaspidy/bug-free-eureka#work-order-status) and the [work-order board](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/WORK_ORDERS.md).*
 
 ## Releases
 
@@ -14,7 +14,7 @@ Planning dates — security beats schedule.
 | v0.4 | More rules, public beta (planned January 2027) |
 | v1.0 | Stable release after review (planned February 2027) |
 
-Nothing is published to npm until the release checks pass and the maintainer approves.
+Nothing is published to npm until the release checks pass and the maintainer approves. The first release is planned as a beta (`0.1.0-beta.N`, npm tag `beta`). How releases work: [[Releases]].
 
 ## Work orders
 
@@ -30,7 +30,7 @@ Nothing is published to npm until the release checks pass and the maintainer app
 | WO-007 | Express adapter: rate limiter, redacting audit logger, Redis store | ✅ Done |
 | WO-008 | Cross-platform CI, CodeQL, dependency review, Dependabot | ✅ Done |
 | WO-009 | Documentation site ([bitsaspidy.github.io/bug-free-eureka](https://bitsaspidy.github.io/bug-free-eureka/)) | ✅ Done |
-| WO-010 | npm publishing (Changesets, provenance) | ⏳ To do |
+| WO-010 | npm publishing pipeline (Changesets, package validation, OIDC, provenance); nothing published yet | ✅ Done |
 | WO-011 | Sponsors and governance | ⏳ To do |
 | WO-012 | External beta | ⏳ To do |
 | WO-013 | Stable v1.0.0 | ⏳ To do |

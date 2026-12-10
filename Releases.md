@@ -1,0 +1,32 @@
+# Releases
+
+How Bug-Free Eureka versions and publishes `@bug-free-eureka/core`, `@bug-free-eureka/express` and `@bug-free-eureka/cli`. **Nothing is published yet.** The full policy, including the maintainer's setup checklist, is [`docs/release-policy.md`](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/release-policy.md) ([on the docs site](https://bitsaspidy.github.io/bug-free-eureka/release-policy)).
+
+## Rules
+
+* SemVer and [Changesets](https://github.com/changesets/changesets). Before 1.0, a breaking change is a minor bump marked **BREAKING**. The three packages share version numbers.
+* Only the maintainer approves a publish. Publishing runs only from `main`, in the release workflow, after approval of the `npm-release` environment.
+* npm trusted publishing (OIDC) with provenance. No npm token is stored, and pull requests never get publish credentials.
+* A bad release is fixed forward with a patch.
+
+## How a release happens
+
+1. A pull request that changes a package adds a changeset (`npm run changeset`).
+2. On `main`, the release workflow opens or updates a **version PR** that bumps versions and writes the changelogs.
+3. The maintainer merges the version PR.
+4. The publish job waits for the maintainer's approval, checks the packages again, publishes, then creates tags and GitHub releases.
+
+## Betas
+
+The first releases are planned as betas: `0.1.0-beta.0`, `0.1.0-beta.1`, and so on, under the npm tag `beta`. Install them with `npm install @bug-free-eureka/core@beta`. A plain `npm install` keeps the latest stable version.
+
+## What every release is checked for
+
+On every pull request, on Linux, Windows and macOS:
+
+* **Package contents:** only `dist/`, `README.md`, `LICENSE` and `package.json` (the CLI also ships its JSON schema). No tests, fixtures, sources or build-machine paths.
+* **Metadata and types:** `publint` and `@arethetypeswrong/cli` for both `import` and `require`.
+* **Clean install:** the packed packages are installed into a fresh project, then ESM import, CommonJS require, `bug-free-eureka --version` and `bug-free-eureka audit` must work.
+* **Beta dry run:** the packages are versioned to a beta, then built, tested and installed the same way. Nothing is published.
+
+Plus the full release checklist in [[Roadmap and Status|Roadmap-and-Status]].

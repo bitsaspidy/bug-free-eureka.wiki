@@ -10,6 +10,7 @@
 **Project**
 * [[Architecture]]
 * [[Roadmap and Status|Roadmap-and-Status]]
+* [[Releases]]
 * [[Contributing]]
 * [[Security]]
 

@@ -6,7 +6,7 @@
 
 Bug-Free Eureka is a free, open-source (Apache-2.0) API security toolkit for **Node.js and Express**. It finds common security misconfigurations — missing security headers, missing request-size limits, secrets in logs, unsafe trusted-proxy settings — and it runs **inside your existing app and workflow**: no separate server, database, Docker, cloud account or subscription.
 
-> **Status: early development.** Nothing is published to npm yet and APIs may change. See [[Roadmap and Status|Roadmap-and-Status]].
+> **Status: early development.** Nothing is published to npm yet and APIs may change. The release pipeline is in place; the first release (planned as a beta) waits for the maintainer. See [[Roadmap and Status|Roadmap-and-Status]] and [[Releases]].
 
 ## Start here
 
@@ -19,6 +19,7 @@ Bug-Free Eureka is a free, open-source (Apache-2.0) API security toolkit for **N
 | Understand how it's built | [[Architecture]] |
 | Add middleware to an Express app | [[Express Adapter]] |
 | Know what's done and what's next | [[Roadmap and Status]] |
+| Know how versions are released and verified | [[Releases]] |
 | Contribute code, tests or a new rule | [[Contributing]] |
 | Report a vulnerability | [[Security]] |
 

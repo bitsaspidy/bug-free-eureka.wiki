@@ -1,7 +1,7 @@
 # FAQ
 
 **Is it on npm?**
-Not yet. Build from source for now — see [[Getting Started|Getting-Started]]. Publishing is planned once the release checks pass.
+Not yet. Build from source for now — see [[Getting Started|Getting-Started]]. The release pipeline is ready; the first release (a beta) will be published once the release checks pass and the maintainer approves. See [[Releases]].
 
 **Does it need a server, database, Docker or an account?**
 No. It runs inside your app and your CI. Redis is optional, only for a shared rate-limit store across multiple instances.
