@@ -12,6 +12,10 @@ Contributions are welcome — code, tests, rule proposals, docs, and testing on 
    Changing the docs? Preview the site with `npm run docs:dev` and check it builds with `npm run docs:build`. The site pages live in `docs/`.
 6. Update `README.md` if your change affects what the README says.
 
+## Working with an AI coding agent
+
+The repo ships project rules, skills and agent roles for Claude Code (`CLAUDE.md`, `.claude/`) and Codex (`AGENTS.md`, `.agents/skills/`, `.codex/`). The `.claude` files are the source of truth, and the Codex files mirror them. See [`docs/AI_TEAM.md`](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/AI_TEAM.md).
+
 ## What reviewers look for
 
 * TypeScript strict, Zod for input validation, typed errors with actionable messages.
