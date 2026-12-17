@@ -1,6 +1,6 @@
 # Roadmap and Status
 
-*Last updated: 17 December 2026 (BFE-008 merged). The live status is the **Work-order status** table in the [README](https://github.com/bitsaspidy/bug-free-eureka#work-order-status) and the [work-order board](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/WORK_ORDERS.md).*
+*Last updated: 17 December 2026 (BFE-004 and BFE-008 merged). The live status is the **Work-order status** table in the [README](https://github.com/bitsaspidy/bug-free-eureka#work-order-status) and the [work-order board](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/WORK_ORDERS.md).*
 
 ## Releases
 
@@ -14,7 +14,7 @@ Planning dates — security beats schedule.
 | v0.4 | More rules, public beta (planned January 2027) |
 | v1.0 | Stable release after review (planned February 2027) |
 
-`0.1.0-beta.1` is the latest beta on npm (tags `beta` and `latest`) with provenance; `0.1.0-beta.0` was the first. BFE-008 (session cookies) is merged to `main` and will ship in the next beta; BFE-002, BFE-004 and BFE-007 are in review. Stable 1.0 follows beta feedback and an API review. See [[Beta Testing|Beta-Testing]]. How releases work: [[Releases]].
+`0.1.0-beta.1` is the latest beta on npm (tags `beta` and `latest`) with provenance; `0.1.0-beta.0` was the first. BFE-004 (login rate limit) and BFE-008 (session cookies) are merged to `main` and will ship in the next beta; BFE-002 and BFE-007 are in review. Stable 1.0 follows beta feedback and an API review. See [[Beta Testing|Beta-Testing]]. How releases work: [[Releases]].
 
 ## Work orders
 
