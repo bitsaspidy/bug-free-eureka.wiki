@@ -1,6 +1,6 @@
 # Roadmap and Status
 
-*Last updated: 17 December 2026 (BFE-002, BFE-004, BFE-007 and BFE-008 merged). The live status is the **Work-order status** table in the [README](https://github.com/bitsaspidy/bug-free-eureka#work-order-status) and the [work-order board](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/WORK_ORDERS.md).*
+*Last updated: 17 December 2026 (all eight v0.3 rules merged; WO-013 started). The live status is the **Work-order status** table in the [README](https://github.com/bitsaspidy/bug-free-eureka#work-order-status) and the [work-order board](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/WORK_ORDERS.md).*
 
 ## Releases
 
@@ -33,7 +33,7 @@ Planning dates — security beats schedule.
 | WO-010 | npm publishing pipeline (Changesets, package validation, OIDC, provenance) | ✅ Done |
 | WO-011 | Sponsors and governance | ✅ Done |
 | WO-012 | External beta: `0.1.0-beta.0` and `beta.1` published, testing guide, feedback form | ✅ Done |
-| WO-013 | Stable v1.0.0 | ⏳ To do |
+| WO-013 | Stable v1.0.0 (community files and threat model done in [#52](https://github.com/bitsaspidy/bug-free-eureka/pull/52); release gate, API review and leaving beta to come) | 🔄 In progress |
 | WO-014 | Post-launch improvement | ⏳ To do |
 
 ## Release checklist (every version)
