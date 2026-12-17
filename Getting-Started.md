@@ -1,6 +1,6 @@
 # Getting Started
 
-> Bug-Free Eureka is on npm as a **beta** (latest: `0.1.0-beta.1`). Install it as [below](#install-from-npm), or build from source.
+> Bug-Free Eureka is on npm as a **beta** (latest: `0.1.0-beta.2`). Install it as [below](#install-from-npm), or build from source.
 
 ## Requirements
 

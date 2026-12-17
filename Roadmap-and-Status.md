@@ -1,6 +1,6 @@
 # Roadmap and Status
 
-*Last updated: 17 December 2026 (all eight v0.3 rules merged; WO-013 started). The live status is the **Work-order status** table in the [README](https://github.com/bitsaspidy/bug-free-eureka#work-order-status) and the [work-order board](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/WORK_ORDERS.md).*
+*Last updated: 17 December 2026 (`0.1.0-beta.2` published with all eight rules; WO-013 in progress). The live status is the **Work-order status** table in the [README](https://github.com/bitsaspidy/bug-free-eureka#work-order-status) and the [work-order board](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/WORK_ORDERS.md).*
 
 ## Releases
 
@@ -14,7 +14,7 @@ Planning dates — security beats schedule.
 | v0.4 | More rules, public beta (planned January 2027) |
 | v1.0 | Stable release after review (planned February 2027) |
 
-`0.1.0-beta.1` is the latest beta on npm (tags `beta` and `latest`) with provenance; `0.1.0-beta.0` was the first. All eight v0.3 rules are now merged to `main`: BFE-002 (CORS), BFE-004 (login rate limit), BFE-007 (stack traces) and BFE-008 (session cookies) join the first four and will ship in the next beta. Stable 1.0 follows beta feedback and an API review. See [[Beta Testing|Beta-Testing]]. How releases work: [[Releases]].
+`0.1.0-beta.2` (17 December 2026) is the latest beta on npm, with provenance; `0.1.0-beta.0` was the first. It ships all eight v0.3 rules: BFE-002 (CORS), BFE-004 (login rate limit), BFE-007 (stack traces) and BFE-008 (session cookies) join the first four. Stable 1.0 follows beta feedback and an API review. See [[Beta Testing|Beta-Testing]]. How releases work: [[Releases]].
 
 ## Work orders
 
@@ -32,7 +32,7 @@ Planning dates — security beats schedule.
 | WO-009 | Documentation site ([bitsaspidy.github.io/bug-free-eureka](https://bitsaspidy.github.io/bug-free-eureka/)) | ✅ Done |
 | WO-010 | npm publishing pipeline (Changesets, package validation, OIDC, provenance) | ✅ Done |
 | WO-011 | Sponsors and governance | ✅ Done |
-| WO-012 | External beta: `0.1.0-beta.0` and `beta.1` published, testing guide, feedback form | ✅ Done |
+| WO-012 | External beta: `0.1.0-beta.0`, `beta.1` and `beta.2` published, testing guide, feedback form | ✅ Done |
 | WO-013 | Stable v1.0.0 (community files and threat model done in [#52](https://github.com/bitsaspidy/bug-free-eureka/pull/52); release gate, API review and leaving beta to come) | 🔄 In progress |
 | WO-014 | Post-launch improvement | ⏳ To do |
 
