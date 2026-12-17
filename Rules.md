@@ -9,10 +9,10 @@ Browse all rules with their evidence formats on the [docs site](https://bitsaspi
 | [BFE-003](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/rules/BFE-003.md) | Missing request-size limit | medium | Implemented |
 | [BFE-005](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/rules/BFE-005.md) | Sensitive data in configured logging | high | Implemented |
 | [BFE-006](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/rules/BFE-006.md) | Unsafe trusted-proxy configuration | high | Implemented |
+| [BFE-002](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/rules/BFE-002.md) | Unsafe CORS on sensitive endpoints | high | Implemented on `main` ([#49](https://github.com/bitsaspidy/bug-free-eureka/pull/49)); not in a published version yet |
 | [BFE-004](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/rules/BFE-004.md) | Missing declared login rate-limit policy | high | Implemented on `main` ([#47](https://github.com/bitsaspidy/bug-free-eureka/pull/47)); not in a published version yet |
 | [BFE-007](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/rules/BFE-007.md) | Stack traces in production error handling | medium | Implemented on `main` ([#48](https://github.com/bitsaspidy/bug-free-eureka/pull/48)); not in a published version yet |
 | [BFE-008](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/rules/BFE-008.md) | Insecure session-cookie properties | high | Implemented on `main` ([#46](https://github.com/bitsaspidy/bug-free-eureka/pull/46)); not in a published version yet |
-| BFE-002 | Unsafe CORS on sensitive endpoints | high | Planned (v0.3) |
 | BFE-009 | Missing auth policy for declared protected routes | high | Later |
 | BFE-010 | Insecure declared TLS deployment config | high | Later |
 
