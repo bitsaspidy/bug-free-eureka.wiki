@@ -22,6 +22,8 @@ Each rule page (linked above) documents the evidence file format, what passes an
 
 Many risks depend on things outside your code — a reverse proxy, a CDN, a load balancer. If the evidence doesn't say how those are configured, a rule won't guess. It reports `not_assessed`, which the CLI never counts as a pass (use `--fail-on-unassessed` to fail CI on it).
 
+The same goes for an unfinished scan. If the evidence says the scan was complete but also lists limits it hit, every rule reports `not_assessed` (on `main` since [#60](https://github.com/bitsaspidy/bug-free-eureka/pull/60), not in a published version yet; BFE-007 already does this in `0.1.0-beta.3`).
+
 ## Proposing a new rule
 
 Open an issue with the **Rule proposal** template. A rule is only merged with pass, fail and not_assessed fixtures, a `docs/rules/BFE-XXX.md` page, and at least 90% branch coverage on its logic. See [[Contributing]].

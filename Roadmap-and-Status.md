@@ -33,7 +33,7 @@ Planning dates — security beats schedule.
 | WO-010 | npm publishing pipeline (Changesets, package validation, OIDC, provenance) | ✅ Done |
 | WO-011 | Sponsors and governance | ✅ Done |
 | WO-012 | External beta: `0.1.0-beta.0`, `beta.1`, `beta.2` and `beta.3` published, testing guide, feedback form | ✅ Done |
-| WO-013 | Stable v1.0.0 (community files and threat model done in [#52](https://github.com/bitsaspidy/bug-free-eureka/pull/52); release gate, API review and leaving beta to come) | 🔄 In progress |
+| WO-013 | Stable v1.0.0 (community files and threat model done in [#52](https://github.com/bitsaspidy/bug-free-eureka/pull/52), adversarial tests in [#59](https://github.com/bitsaspidy/bug-free-eureka/pull/59), scan-coverage check in [#60](https://github.com/bitsaspidy/bug-free-eureka/pull/60); release gate, API review and leaving beta to come) | 🔄 In progress |
 | WO-014 | Post-launch improvement | ⏳ To do |
 
 ## Release checklist (every version)
