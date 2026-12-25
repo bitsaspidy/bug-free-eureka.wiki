@@ -1,6 +1,6 @@
 # Releases
 
-How Bug-Free Eureka versions and publishes `@bug-free-eureka/core`, `@bug-free-eureka/express` and `@bug-free-eureka/cli`. The first release, `0.1.0-beta.0`, was published on 10 December 2026; `0.1.0-beta.1` followed the same day (package README fixes), and `0.1.0-beta.2` on 17 December 2026 (rules BFE-002, 004, 007 and 008, so all eight rules), with `0.1.0-beta.3` later that day (BFE-008 fixes), and `0.1.0-beta.4` on 22 December 2026 (an unfinished scan can no longer pass as complete). The full policy, including a record of the first-publish setup, is [`docs/release-policy.md`](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/release-policy.md) ([on the docs site](https://bitsaspidy.github.io/bug-free-eureka/release-policy)).
+How Bug-Free Eureka versions and publishes `@bug-free-eureka/core`, `@bug-free-eureka/express` and `@bug-free-eureka/cli`. The first release, `0.1.0-beta.0`, was published on 10 December 2026; `0.1.0-beta.1` followed the same day (package README fixes), and `0.1.0-beta.2` on 17 December 2026 (rules BFE-002, 004, 007 and 008, so all eight rules), with `0.1.0-beta.3` later that day (BFE-008 fixes), and `0.1.0-beta.4` on 22 December 2026 (an unfinished scan can no longer pass as complete) and `0.1.0-beta.5` on 25 December 2026 (stricter BFE-004 login limits). The full policy, including a record of the first-publish setup, is [`docs/release-policy.md`](https://github.com/bitsaspidy/bug-free-eureka/blob/main/docs/release-policy.md) ([on the docs site](https://bitsaspidy.github.io/bug-free-eureka/release-policy)).
 
 ## Rules
 
@@ -18,7 +18,7 @@ How Bug-Free Eureka versions and publishes `@bug-free-eureka/core`, `@bug-free-e
 
 ## Betas
 
-`main` is in Changesets beta mode (since WO-012), so version pull requests produce `0.1.0-beta.0`, `0.1.0-beta.1`, `0.1.0-beta.2`, `0.1.0-beta.3`, `0.1.0-beta.4` (all published), and so on, under the npm tag `beta`. Install betas with `npm install @bug-free-eureka/core@beta`. Until a stable version exists, `latest` also points at the newest beta. Changesets does not move `latest` for betas, so the maintainer sets it after each beta publish. How to test and give feedback: [[Beta Testing|Beta-Testing]].
+`main` is in Changesets beta mode (since WO-012), so version pull requests produce `0.1.0-beta.0`, `0.1.0-beta.1`, `0.1.0-beta.2`, `0.1.0-beta.3`, `0.1.0-beta.4`, `0.1.0-beta.5` (all published), and so on, under the npm tag `beta`. Install betas with `npm install @bug-free-eureka/core@beta`. Until a stable version exists, `latest` also points at the newest beta. Changesets does not move `latest` for betas, so the maintainer sets it after each beta publish. How to test and give feedback: [[Beta Testing|Beta-Testing]].
 
 ## What every release is checked for
 
