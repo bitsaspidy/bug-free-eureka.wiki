@@ -38,7 +38,7 @@ Config and evidence files must be JSON, at most 8 MiB, and inside the project di
 | 2 | Usage, config or path error |
 | 3 | Internal error — rerun with `--debug` and report it |
 
-On `main` since [#65](https://github.com/bitsaspidy/bug-free-eureka/pull/65), not published yet: `audit` also exits 2 when there is no config file, or when no enabled rule has an evidence file, because nothing would be checked. Up to `0.1.0-beta.5` these cases exit 0.
+Since `0.1.0-beta.6` ([#65](https://github.com/bitsaspidy/bug-free-eureka/pull/65)), `audit` also exits 2 when there is no config file, or when no enabled rule has an evidence file, because nothing would be checked. Up to `0.1.0-beta.5` these cases exit 0.
 
 ## Use in GitHub Actions (SARIF)
 
